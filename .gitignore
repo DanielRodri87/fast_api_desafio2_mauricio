@@ -1,0 +1,28 @@
+# --- Python Bytecode e Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Ambientes Virtuais (Virtual Envs) ---
+# Ignora pastas comuns de ambientes virtuais
+venv/
+.venv/
+env/
+.env
+
+# --- Arquivos de IDE e Sistema Operacional ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Arquivos Gerados pelo Projeto (Dados e Imagens) ---
+# Ignora imagens geradas na pasta static, mas mantém a pasta
+static/images/*
+!static/images/.gitkeep
+
+# Ignora CSVs locais usados para teste (como o matriz.csv da raiz)
+*.csv
+
+# --- Logs e Erros ---
+*.log
